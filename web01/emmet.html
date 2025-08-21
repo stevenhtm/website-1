@@ -1,0 +1,83 @@
+
+html>head>meta*2+title^body>h1
+<html>
+<head>
+    <meta>
+    <meta>
+    <title></title>
+</head>
+<body>
+    <h1></h1>
+</body>
+</html>
+
+table>tr>th*2^(tr>td*3)*2
+<table>
+    <tr>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+</table>
+
+
+head>meta[charset="UTF-8"]+meta[name="viewport"][content="width=device-width][initial-scale=1.0"]+title{我的第一份HTML5文件}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一份HTML5文件</title>
+</head>
+
+h2.first
+<h2 class="first"></h2>
+
+h2#second
+<h2 id="second"></h2>
+
+h3.first#second
+<h3 class="first" id="second"></h3>
+
+ol>li{編號$$}*5
+<ol>
+    <li>編號01</li>
+    <li>編號02</li>
+    <li>編號03</li>
+    <li>編號04</li>
+    <li>編號05</li>
+</ol>
+
+ol>li{編號$$@11}*5
+<ol>
+    <li>編號11</li>
+    <li>編號12</li>
+    <li>編號13</li>
+    <li>編號14</li>
+    <li>編號15</li>
+</ol>
+
+ol>li{Text $$@-}*5
+<ol>
+    <li>Text 05</li>
+    <li>Text 04</li>
+    <li>Text 03</li>
+    <li>Text 02</li>
+    <li>Text 01</li>
+</ol>
+
+ol>li{Text $$@-11}*5
+<ol>
+    <li>Text 15</li>
+    <li>Text 14</li>
+    <li>Text 13</li>
+    <li>Text 12</li>
+    <li>Text 11</li>
+</ol>

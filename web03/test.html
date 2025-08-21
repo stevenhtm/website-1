@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表格</title>
+</head>
+<body>
+    <table border="10" cellpadding="10" cellspacing="10">
+        <thead>
+            <tr>
+                <th>A</th>
+                <th>B</th>
+                <th>C</th>
+                <th>D</th>
+            </tr>
+            <tr>
+                <td>A1</td>
+                <td>B1</td>
+                <td>C1</td>
+                <td>D1</td>
+            </tr>
+    </table>
+<P></P>
+    <table border="10" width="300" height="300" cellpadding="10" cellspacing="10">
+        <thead>
+            <tr>
+                <th width="20%" height="20%"></th>
+                <th>A</th>
+                <th>B</th>
+                <th>C</th>
+                <th>D</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>1</th>
+                <td>A1</td>
+                <td style="border:none;"></td>
+                <td>C1</td>
+                <td>D1</td>
+            </tr>
+            <tr>
+                <th>2</th>
+                <td>A2</td>
+                <td>B2</td>
+                <td>C2</td>
+            </tr>
+            <tr>
+                <th>3</th>
+                <td style="border:none;"></td>
+                <td>B3</td>
+                <td>C3</td>
+                <td>D3</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th>4</th>
+                <td>A4</td>
+                <td style="border:none;"></td>
+                <td>C4</td>
+                <td>D4</td>
+            </tr>
+    </table>
+    <p></p>
+    <table border="10" cellpadding="10" cellspacing="10" width="500" style="table-layout: fixed;"> 
+        <caption style="font-size: large; font-weight: bold;">&lt;table&gt;表格&lt;/table&gt;</caption>
+        <tr>
+            <td align="center" valign="middle" colspan="4">1 ~ 4</td>
+            <!-- <td align="center" valign="middle">2</td>
+            <td align="center" valign="middle">3</td>
+            <td align="center" valign="middle">4</td> -->
+        </tr>
+        <tr>
+            <td align="center" valign="middle" colspan="3">5 ~ 7</td>
+            <!-- <td align="center" valign="middle">6</td>
+            <td align="center" valign="middle">7</td> -->
+            <td align="center" valign="middle">8</td>
+        </tr>
+        <tr>
+            <td align="center" valign="middle">9</td>
+            <td align="center" valign="middle" colspan="2">10</td>
+            <!-- <td align="center" valign="middle">11</td> -->
+            <td align="center" valign="middle" rowspan="2">12 & 16</td>
+        </tr>
+        <tr>
+            <td align="center" valign="middle" rowspan="3">13</td>
+            <td align="center" valign="middle" rowspan="2">14 & 18</td>
+            <td align="center" valign="middle">15</td>
+            <!-- <td align="center" valign="middle">16</td> -->
+        </tr>
+        <tr>
+            <!-- <td align="center" valign="middle">17</td> -->
+            <!-- <td align="center" valign="middle">18</td> -->
+            <td align="center" valign="middle" colspan="2">19 & 20</td>
+            <!-- <td align="center" valign="middle">20</td> -->
+        </tr>
+        <tr>
+            <!-- <td align="center" valign="middle">21</td> -->
+            <td align="center" valign="middle" colspan="3">22 ~ 24</td>
+            <!-- <td align="center" valign="middle">23</td>
+            <td align="center" valign="middle">24</td> -->
+        </tr>
+    </table>
+    <p></p>
+    
+</body>
+</html>

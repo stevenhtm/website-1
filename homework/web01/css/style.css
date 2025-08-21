@@ -1,0 +1,252 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/earlyaccess/notosanstc.css");
+@import url("https://fonts.googleapis.com/earlyaccess/cwtexming.css");
+@import url("https://fonts.googleapis.com/earlyaccess/cwtexyen.css");
+@import url("https://fonts.googleapis.com/earlyaccess/cwtexkai.css");
+@import url("https://fonts.googleapis.com/earlyaccess/cwtexfansong.css");
+body {
+  background-color: #7e7e7e;
+  background-image: url("../images/bg1.jpg");
+  background-repeat: repeat-x;
+}
+
+.background-box {
+  background-image: url("../images/bg1.jpg");
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+a {
+  color: #ff0000;
+}
+a:visited {
+  color: #77c8a3;
+}
+a:hover {
+  color: #00ff00;
+}
+a:active {
+  color: #cc9900;
+}
+
+header,
+nav,
+footer {
+  text-align: center;
+  font-family: Noto Sans TC, sans-serif;
+}
+
+h1 {
+  width: 15vw;
+  margin: 40px auto auto;
+  padding: 1.5em 2em;
+  font-size: 15vw;
+  font-family: "cwTeXMing", serif;
+  text-align: center;
+  max-width: 90%;
+}
+
+header p {
+  line-height: 0.5em;
+  color: #ffffff;
+}
+
+.pill-heading {
+  display: inline-block;
+  font-size: 1.5em;
+  color: white;
+  background: linear-gradient(to right, blue 47%, #4d4afa 53%);
+  border-radius: 999px;
+  box-shadow: inset 0 1px 3px rgba(255, 255, 255, 0.3), 0 2px 5px rgba(0, 0, 0, 0.3);
+  transition: background 0.4s, box-shadow 0.4s;
+  cursor: pointer;
+}
+.pill-heading:hover {
+  background: linear-gradient(to right, red 47%, #ff6738 53%);
+  box-shadow: inset 0 1px 3px rgba(255, 255, 255, 0.3), 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.menu {
+  margin-left: -2.5em;
+  background: #37413d;
+  padding: 10px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.menu ul {
+  list-style: none;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.menu li {
+  width: 200px;
+}
+.menu li a {
+  color: aliceblue;
+  text-decoration: none;
+  padding: 10px;
+  display: block;
+}
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: background-color 0.3s;
+}
+.menu a:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.contain {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+  color: #37413d;
+  border-left: 6px solid #77c8a3;
+  padding: 10px 15px;
+  margin-top: 40px;
+  font-size: 1.8rem;
+}
+
+h3 {
+  background-color: #e0f7ef;
+  padding: 10px 15px;
+  border-left: 5px solid #ff705b;
+  border-radius: 8px;
+  color: #ff705b;
+  margin-top: 30px;
+}
+
+img.imgL,
+img.imgR {
+  max-width: 45%;
+  height: auto;
+  border-radius: 10px;
+  margin: 0 20px 20px 0;
+  display: block;
+}
+
+.imgR {
+  float: right;
+}
+
+.imgL {
+  float: left;
+}
+
+.about-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+#about img {
+  max-width: 300px;
+  height: auto;
+  margin: 0;
+  flex: 0 0 auto;
+}
+#about dl {
+  flex: 1 1 400px;
+  background: #c8c8c9;
+  border-radius: 8px;
+  padding: 20px;
+  height: auto;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.more {
+  text-align: right;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+.more a::after {
+  content: url("../images/ico_arrow.png");
+  margin-left: 5px;
+}
+
+a[href^=mailto]::after {
+  content: url("../images/ico_mail.png");
+  margin-left: 5px;
+}
+
+a[href*=com]::after {
+  content: url("../images/ico_blank.png");
+  margin-left: 5px;
+}
+
+footer {
+  background-color: #2f4f4f;
+  color: #eee;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+dl {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+dd {
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+@media screen and (max-width: 550px) {
+  .menu li {
+    flex: 100%;
+  }
+  h1 {
+    width: 120px;
+  }
+}
+@media screen and (max-width: 768px) {
+  h1 {
+    width: 150px;
+  }
+  img.imgL,
+  img.imgR {
+    float: none;
+    /* 取消浮動，改為置中 */
+    margin: 0 auto 20px;
+    display: block;
+    max-width: 90%;
+  }
+  .contain {
+    padding: 20px 15px;
+  }
+  .about-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+  #about dl {
+    width: 90%;
+  }
+}/*# sourceMappingURL=style.css.map */

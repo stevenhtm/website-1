@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="UTF-8"> <!-- 設定網頁編碼為 UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 響應式設計設定 -->
+    <link rel="icon" href="" type="image/x-icon" /> <!-- 設定網站小圖示 -->
+    <title>Bootstrap 表單</title> <!-- 網頁標題 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 載入 Bootstrap CSS 5.2.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 載入 Bootstrap CSS 5.3.7 -->
+    <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.2.1/css/all.css"> -->
+    <!-- 載入舊版 fontawesome v6.2.1 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <!-- 載入新版 fontawesome v7.0.0 -->
+</head>
+
+<body>
+    <div class="container">
+        <div class="display-5 fw-900 m-5">1-1.文字表單</div>
+        <div class="row">
+            <div class="mb-3">
+                <label for="username" class="form-label">帳號</label>
+                <input type="text" name="username" id="username" class="form-control">
+                <div class="form-text">不會記憶任何資料！</div>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">密碼</label>
+                <input type="text" name="password" id="password" class="form-control">
+                <div class="form-text">不會記憶任何資料！</div>
+            </div>
+            <button type="button" class="btn bg-warning mb-3">取消</button>
+            <button type="submit" class="btn bg-success">送出</button>
+        </div>
+
+        <div class="display-5 fw-900 m-5">1-2.文字表單（橫向）</div>
+        <div class="row align-items-center my-3">
+            <div class="col-auto">
+                <label for="username" class="form-label">帳號</label>
+            </div>
+            <div class="col-auto">
+                <input disabled type="text" name="username" id="username" class="form-control">
+            </div>
+            <div class="col-auto">
+                <div class="form-text">不會記憶任何資料！</div>
+            </div>
+        </div>
+        <div class="row align-items-center my-3">
+            <div class="col-auto">
+                <label for="password" class="form-label">密碼</label>
+            </div>
+            <div class="col-auto">
+                <input type="text" name="password" id="password" class="form-control">
+            </div>
+            <div class="col-auto">
+                <div class="form-text">不會記憶任何資料！</div>
+            </div>
+        </div>
+        <button type="button" class="btn bg-warning">取消</button>
+        <button type="submit" class="btn bg-success">送出</button>
+
+        <div class="display-5 fw-900 m-5">2-1.Form controls</div>
+        <div class="row">
+            <input type="text" placeholder="form-control-lg" class="form-control-lg my-3">
+            <input type="text" placeholder="form-control" class="form-control my-3">
+            <input type="text" placeholder="form-control-sm" class="form-control-sm my-3">
+        </div>
+
+        <div class="display-5 fw-900 m-5">2-1.Form controls</div>
+        <div class="row">
+            <input type="text" placeholder="form-control-lg" class="form-control form-control-lg my-3">
+            <input type="text" placeholder="form-control" class="form-control my-3">
+            <input type="text" placeholder="form-control-sm" class="form-control form-control-sm my-3">
+        </div>
+
+        <div class="display-5 fw-900 m-5">2-2.File input</div>
+        <div class="row">
+            <div class="mb-3">
+                <label class="form-label">單一檔案</label>
+                <input type="file" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">多個檔案</label>
+                <input type="file" class="form-control" multiple>
+            </div>
+        </div>
+
+        <div class="display-5 fw-900 m-5">2-3.Datalists</div>
+        <div class="row">
+            <label for="" class="form-label">美食紀錄</label>
+            <input class="form-control" list="datalistOpitons">
+            <datalist id="datalistOpitons">
+                <option value="麥當勞"></option>
+                <option value="必勝客"></option>
+                <option value="肯德基"></option>
+            </datalist>
+        </div>
+
+        <div class="display-5 fw-900 m-5">3.Select</div>
+        <div class="row">
+            <label for="" class="form-label">美食紀錄</label>
+            <select class="form-select">
+                <option value="麥當勞">麥當勞</option>
+                <option value="必勝客">必勝客</option>
+                <option value="肯德基">肯德基</option>
+            </select>
+        </div>
+
+        <div class="display-5 fw-900 m-5">3.Select</div>
+        <div class="row">
+            <label for="" class="form-label">美食紀錄</label>
+            <select class="form-select" size="3" multiple>
+                <option value="麥當勞">麥當勞</option>
+                <option value="必勝客">必勝客</option>
+                <option value="肯德基">肯德基</option>
+            </select>
+            <select class="form-select form-select-sm">
+                <option value="麥當勞">麥當勞</option>
+                <option value="必勝客">必勝客</option>
+                <option value="肯德基">肯德基</option>
+            </select>
+        </div>
+
+        <div class="display-5 fw-900 m-5">4.Checks & Radios</div>
+        <div class="row my-3">
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" checked>
+                <label class="form-check-label">麥當勞</label>
+            </div>
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input">
+                <label class="form-check-label">必勝客</label>
+            </div>
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input">
+                <label class="form-check-label">肯德基</label>
+            </div>
+        </div>
+
+        <div class="row my-3">
+            <div class="col-12">
+                <div class="form-check form-check-inline">
+                    <input type="checkbox" class="form-check-input" checked>
+                    <label class="form-check-label">麥當勞</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input type="checkbox" class="form-check-input">
+                    <label class="form-check-label">必勝客</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input type="checkbox" class="form-check-input">
+                    <label class="form-check-label">肯德基</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="row my-3">
+            <div class="form-check">
+                <input name="radio1" type="radio" class="form-check-input" checked>
+                <label class="form-check-label">麥當勞</label>
+            </div>
+            <div class="form-check">
+                <input name="radio1" type="radio" class="form-check-input">
+                <label class="form-check-label">必勝客</label>
+            </div>
+            <div class="form-check">
+                <input name="radio1" type="radio" class="form-check-input">
+                <label class="form-check-label">肯德基</label>
+            </div>
+        </div>
+
+        <div class="row my-3">
+            <div class="col-12">
+                <div class="form-check form-check-inline">
+                    <input name="radio2" type="radio" class="form-check-input" checked>
+                    <label class="form-check-label">麥當勞</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input name="radio2" type="radio" class="form-check-input">
+                    <label class="form-check-label">必勝客</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input name="radio2" type="radio" class="form-check-input">
+                    <label class="form-check-label">肯德基</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="row my-3">
+            <div class="form-check form-switch">
+                <input type="checkbox" role="switch" class="form-check-input" checked>
+                <label class="form-check-label">麥當勞</label>
+            </div>
+            <div class="form-check form-switch">
+                <input type="checkbox" role="switch" class="form-check-input">
+                <label class="form-check-label">必勝客</label>
+            </div>
+            <div class="form-check form-switch">
+                <input type="checkbox" role="switch" class="form-check-input" disabled>
+                <label class="form-check-label">肯德基</label>
+            </div>
+        </div>
+
+        <!-- ----------------------- -->
+
+        <div class="row my-3">
+            <div class="form-check form-switch">
+                <input type="checkbox" role="switch" class="form-check-input" id="mcDonaldsSwitch" checked>
+                <label class="form-check-label">麥當勞</label>
+            </div>
+            <div class="form-check form-switch">
+                <input type="checkbox" role="switch" class="form-check-input" id="pizzaHutSwitch">
+                <label class="form-check-label">必勝客</label>
+            </div>
+            <div class="form-check form-switch">
+                <input type="checkbox" role="switch" class="form-check-input" id="kfcSwitch" disabled>
+                <label class="form-check-label">肯德基</label>
+            </div>
+        </div>
+
+        <script>
+            const mcDonaldsSwitch = document.getElementById('mcDonaldsSwitch');
+            const pizzaHutSwitch = document.getElementById('pizzaHutSwitch');
+
+            // 監聽麥當勞開關的變化
+            mcDonaldsSwitch.addEventListener('change', function () {
+                // 如果麥當勞被打開，關閉必勝客
+                if (this.checked) {
+                    pizzaHutSwitch.checked = false;
+                }
+                // 如果麥當勞被關閉，打開必勝客
+                else {
+                    pizzaHutSwitch.checked = true;
+                }
+            });
+
+            // 監聽必勝客開關的變化
+            pizzaHutSwitch.addEventListener('change', function () {
+                // 如果必勝客被打開，關閉麥當勞
+                if (this.checked) {
+                    mcDonaldsSwitch.checked = false;
+                }
+                // 如果必勝客被關閉，打開麥當勞
+                else {
+                    mcDonaldsSwitch.checked = true;
+                }
+            });
+        </script>
+
+        <!-- --------------- -->
+
+        <div class="display-5 fw-900 m-5">5.Range</div>
+        <div class="row">
+            <label for="customRange" class="form-label">range</label>
+            <input type="range" id="customRange" class="form-range" min="0" max="100" step="1">
+        </div>
+        <div class="row">
+            數量：<span id="number">0</span>
+        </div>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", () => {
+                const range = document.querySelector("#customRange");
+                const number = document.getElementById("number");
+
+                range.addEventListener("input", (evt) => {
+                    number.innerHTML = evt.target.value;
+                });
+            });
+        </script>
+
+        <!-- ================== -->
+
+        <div class="display-5 fw-900 m-5">6.input群組</div>
+		<div class="row">
+			<div class="mb-3">
+				<span>@</span>
+				<input type="text">
+			</div>
+			<div class="mb-3 input-group">
+				<span class="input-group-text">@</span>
+				<input type="text">
+			</div>
+		</div>
+
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script> <!-- 載入 jQuery -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap 5.2.3 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap 5.3.7 JS -->
+</body>
+
+</html>

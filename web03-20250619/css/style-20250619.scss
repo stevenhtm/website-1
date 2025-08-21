@@ -1,0 +1,484 @@
+* {
+    // 全站預設樣式
+    padding: 0; // 移除內距
+    margin: 0; // 移除外距
+    box-sizing: border-box; // 設定盒模型為 border-box
+    font-family: 'Noto Sans TC', sans-serif; // 使用台灣正黑體
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    // 所有標題元素
+    font-weight: normal; // 字重設定為正常（不粗體）
+}
+
+header {
+    // 頁首區塊
+    display: flex; // 使用 flex 排版
+    flex-wrap: wrap; // 換行
+    align-items: center; // 垂直置中
+    position: sticky; // 固定在頂部
+    top: 0; // 從頂部開始
+    z-index: 1; // 層級設定
+    background-color: white; // 白色背景
+    // box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); // 輕微陰影效果
+
+    div.logo {
+        // LOGO 區塊
+        display: flex; // 使用 flex
+        align-items: center; // 垂直置中
+        flex-grow: 5; // 優先放大
+        flex-shrink: 1; // 可以縮小
+        flex-basis: 400px; // 初始寬度
+        margin-left: 1rem; // 左邊距離
+
+        img {
+            // LOGO 圖片
+            width: 6vw; // 寬度為視窗寬度的 6%
+            height: 6vw; // 高度與寬度相同
+        }
+
+        h1 {
+            margin-left: 0.5rem; // 標題左邊距離
+        }
+    }
+
+    nav {
+        // 導覽列
+        flex: 2 1 400px; // 彈性設定：放大2、縮小1、初始400px
+
+        ul {
+            // 導覽列項目清單
+            display: flex; // 使用 flex
+            list-style-type: none; // 移除項目符號
+            justify-content: space-around; // 平均分配間距
+
+            li {
+                // 每個選單項目
+
+                a {
+                    // 錨點連結
+                    color: #09777d; // 深綠色字
+                    text-decoration: none; // 移除底線
+                    font-size: 1.35rem; // 字體大小
+
+                    &:hover {
+                        // 滑鼠懸停效果
+                        opacity: 0.6; // 滑過時透明度降低（變淡）
+                    }
+                }
+            }
+        }
+    }
+}
+
+main {
+
+    // 主內容區
+    section.backImage {
+        // 背景圖區塊
+        min-height: 90vh; // 高度至少為視窗高度90%
+        width: 100%; // 滿版寬
+        background-image: url("../Pictures/pexels-photo-416676.jpeg"); // 設定背景圖
+        background-size: cover; // 填滿並保持比例
+        background-position: center; // 置中
+        position: relative; // 相對定位
+        z-index: 0; // 預設層級
+
+        div.filter {
+            // 半透明遮罩層
+            background-color: rgba(0, 0, 0, 0.2); // 黑色透明度20%
+            width: 100%; // 滿版寬
+            min-height: 90vh; // 高度與背景一致
+            position: absolute; // 絕對定位
+            top: 0; // 從頂部開始
+            z-index: -1; // 蓋在背景圖下面
+        }
+
+        display: flex; // 區塊內容使用 flex
+        justify-content: center; // 水平置中
+        align-items: center; // 垂直置中
+        flex-direction: column; // 元素垂直排列
+        text-align: center; // 文字置中
+
+        h3 {
+            // 區塊標題
+            font-size: 3.5rem; // 字體大小
+            color: white; // 白色文字
+            margin: 2rem 0rem; // 上下間距
+        }
+
+        button.start {
+            // 開始按鈕
+            background-color: #3bf0e5; // 淺藍綠色背景
+            padding: 0.75rem 1.5rem; // 內距
+            font-size: 1.5rem; // 字體大小
+            color: white; // 白色文字
+            border: none; // 無邊框
+            border-radius: 1rem; // 圓角
+            cursor: pointer; // 滑鼠變手型
+
+            &:hover {
+                // 滑鼠懸停效果
+                background-color: #09777d; // 深綠色背景
+                opacity: 0.6; // 滑過時透明度降低（變淡）
+            }
+        }
+    }
+
+    section.second {
+        // 第二區塊（內容卡片）
+        min-height: 100vh; // 高度至少為整個螢幕高
+
+        section.cards {
+            // 卡片群區塊
+            display: flex; // 使用 flex 排列
+            // border: 2px solid red; // 測試紅色邊框
+            width: 80%; // 寬度80%
+            min-height: 80vh; // 最小高度
+            flex-wrap: wrap; // 換行排列
+
+            div.card {
+                // 每張卡片
+                // border: 2px solid blue; // 測試藍色邊框
+                display: flex; // 使用 flex
+                flex-direction: column; // 垂直排列
+                align-items: center; // 水平置中
+                justify-content: space-around; // 均勻分布
+                padding: 1rem; // 內距
+                flex: 1 1 300px; // 彈性卡片設定
+
+                div.image-container {
+                    // 圖片容器
+                    overflow: hidden; // 隱藏溢出部分
+                    width: 15vw; // 寬度視窗寬度的 15%
+                    height: 15vw; // 高度相同
+                    border-radius: 50%; // 圓形容器
+
+                    img {
+                        // 卡片圖片
+                        // margin: 1rem 0rem; // 上下間距
+                        width: 15vw; // 寬度視窗寬度的 15%
+                        height: 15vw; // 高度相同
+                        border-radius: 50%; // 圓形圖片
+                        transform: all 0.2s ease-in-out; // 圖片變形過渡效果
+
+                        &:hover {
+                            // 滑鼠懸停效果
+                            transform: scale(1.1); // 放大圖片
+                        }
+                    }
+                }
+
+
+                h4 {
+                    // 卡片標題
+                    font-size: 2rem; // 字體大小
+                    margin: 1rem 0rem; // 上下間距
+                }
+
+                p {
+                    // 卡片段落
+                    font-size: 1.25rem; // 字體大小
+                }
+
+                a {
+                    // 卡片按鈕
+                    margin: 1rem 0rem; // 上下間距
+                    text-decoration: none; // 移除底線
+                    padding: 1rem 1.5rem; // 內距
+                    background-color: #09777d; // 深綠色背景
+                    color: white; // 白色文字
+                    font-size: 1.25rem; // 字體大小
+
+                    &:hover {
+                        // 滑鼠懸停效果
+                        opacity: 0.6; // 滑過時透明度降低（變淡）
+                    }
+                }
+            }
+        }
+
+        display: flex; // 整個區塊使用 flex 排列
+        flex-direction: column; // 垂直排列
+        align-items: center; // 水平置中
+        text-align: center; // 文字置中
+
+        h2 {
+            // 區塊標題
+            font-size: 2rem; // 字體大小
+            margin: 2rem 0rem; // 上下間距
+        }
+    }
+
+    section.about_us {
+        background-image: url("../Pictures/pexels-fauxels-3182774.jpg");
+        background-size: cover; // 填滿並保持比例
+        background-position: center; // 置中
+        position: relative; // 相對定位
+        z-index: 0; // 預設層級
+
+        div.filter {
+            // 半透明遮罩層
+            background-color: rgba(0, 0, 0, 0.5); // 黑色透明度20%
+            width: 100%; // 滿版寬
+            min-height: 100%; // 高度與背景一致
+            position: absolute; // 絕對定位
+            top: 0; // 從頂部開始
+            z-index: -1; // 蓋在背景圖下面
+        }
+
+        h2 {
+            font-size: 2rem; // 區塊標題字體大小
+            text-align: center; // 文字置中
+            padding-top: 1rem;
+            color: white;
+        }
+
+        div.content {
+            display: grid;
+            grid-template-columns: repeat(2, 45vw);
+            gap: 1rem;
+            justify-content: center;
+            padding: 1rem;
+
+            p {
+                color: white;
+                text-align: left;
+                font-size: 1.25rem;
+                margin: 10px;
+            }
+
+            p:nth-child(1),
+            p:nth-child(2) {
+                grid-column: auto; // 各佔一欄
+            }
+
+            p:nth-child(3) {
+                grid-column: 1 / span 2; // 從第1欄跨到第2欄，寬度=整列
+            }
+        }
+    }
+}
+
+
+
+footer {
+    // 頁尾區塊
+    display: flex; // 使用 flex
+    flex-direction: column; // 垂直排列
+    align-items: center; // 水平置中
+    min-height: 40vh; // 最小高度
+    justify-content: space-around; // 垂直平均間距
+    background-color: rgb(207, 207, 207); // 淺灰背景
+
+    div.logo {
+        // LOGO 區塊
+        display: flex; // 使用 flex
+        align-items: center; // 垂直置中
+
+        img {
+            // LOGO 圖片
+            width: 6vw; // 寬度 6% 視窗寬
+            height: 6vw; // 高度相同
+        }
+
+        h1 {
+            margin-left: 0.5rem; // 標題左邊距離
+        }
+    }
+
+    nav {
+        // 導覽列
+        width: 30%; // 寬度 30%
+
+        ul {
+            // 清單
+            display: flex; // 使用 flex
+            list-style-type: none; // 移除項目符號
+            width: 100%; // 滿版寬度
+            justify-content: space-around; // 平均分配
+            flex-wrap: wrap; // 換行
+
+            li {
+                // 每個選單項目
+                flex-basis: 100px; // 最小寬度 100px
+
+                a {
+                    // 錨點連結
+                    color: black; // 黑色文字
+                    text-decoration: none; // 無底線
+                    font-size: 1.35rem; // 字體大小
+
+                    &:hover {
+                        // 滑鼠懸停效果
+                        opacity: 0.6; // 滑過時透明度降低（變淡）
+                    }
+                }
+            }
+        }
+    }
+
+    section.links {
+
+        // 連結區
+        a {
+            // 每個連結
+            margin: 0rem 1rem; // 左右間距
+
+            img {
+                // 圖片圖示
+                width: 5vw; // 寬度 5%
+                height: 5vw; // 高度 5%
+            }
+        }
+    }
+}
+
+/* width */
+::-webkit-scrollbar {
+    // 自訂滾動條樣式
+    // 滾動條寬度
+    width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    // 滾動條軌道
+    // 滾動條背景
+    background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    // 滾動條滑塊
+    background: #555555;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    // 滑鼠懸停時的滑塊樣式
+    background: #555555;
+}
+
+
+// 響應式設計：小於 550px 螢幕
+@media screen and (max-width: 550px) {
+    header {
+
+        // 頁首
+        div.logo {
+            // LOGO 區塊
+            justify-content: center; // 水平置中
+
+            h1 {
+                margin-left: 0.5rem; // 標題左間距
+            }
+
+            img {
+                width: 15vw; // 放大 LOGO 寬度
+                height: 15vw; // 放大 LOGO 高度
+            }
+        }
+
+        nav {
+            // 導覽列
+            width: 100%; // 寬度 100%
+
+            ul {
+                li {
+                    flex-basis: 100%; // 每個選單項目寬度 100%
+                    text-align: center; // 文字置中
+                    margin: 0.5rem 0rem; // 上下間距
+                }
+            }
+        }
+    }
+
+    footer {
+
+        // 頁尾
+        div.logo {
+            h1 {
+                margin-top: 0.5rem; // 標題上間距
+                margin-left: 0.5rem; // 標題左間距
+            }
+
+            img {
+                width: 15vw; // 放大 LOGO 寬度
+                height: 15vw; // 放大 LOGO 高度
+            }
+        }
+
+        nav {
+            // 導覽列
+            width: 100%; // 寬度 100%
+
+            ul {
+                li {
+                    flex-basis: 100%; // 每個選單項目寬度 100%
+                    text-align: center; // 文字置中
+                    margin: 0.5rem 0rem; // 上下間距
+                }
+            }
+        }
+
+        section.links {
+            // 連結區
+            margin-top: 0.5rem; // 上間距
+
+            a {
+                img {
+                    width: 10vw; // 放大圖示寬度
+                    height: 10vw; // 放大圖示高度
+                }
+            }
+        }
+    }
+}
+
+// 響應式設計：小於 816px 螢幕
+@media screen and (max-width: 816px) {
+    header {
+
+        // 頁首
+        div.logo {
+            // LOGO 區塊
+            justify-content: center; // 水平置中
+
+            h1 {
+                margin-left: 0.5rem; // 標題左間距
+            }
+        }
+
+        nav {
+            // 導覽列
+            width: 100%; // 寬度 100%
+
+            ul {
+                li {
+                    flex-basis: 100%; // 每個選單項目寬度 100%
+                    text-align: center; // 文字置中
+                    margin: 0.5rem 0rem; // 上下間距
+                }
+            }
+        }
+    }
+
+    main {
+        section.second {
+            section.cards {
+                div.card {
+                    img {
+                        width: 40vw; // 圖片變大
+                        height: 40vw; // 圖片變大
+                    }
+                }
+            }
+        }
+    }
+}

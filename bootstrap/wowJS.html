@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CodePen Example</title>
+    <style>
+        /* 全站統一 box-sizing 設定，包含 padding 與 border */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* 主時間軸容器樣式 */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding-top: 20px;
+            background-color: inherit;
+        }
+
+        /* 時間軸中線 */
+        .timeline:after {
+            content: '';
+            position: absolute;
+            width: 5px;
+            background-color: #3290B1;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            margin-left: -2px;
+        }
+
+        /* 第一個時間軸的上方空間 */
+        .timeline--first:after {
+            top: 20px;
+        }
+
+        /* 每一段 Era 的標題樣式 */
+        .era {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            padding-bottom: 20px;
+        }
+
+        .era__title {
+            background-color: #3290B1;
+            color: #EEEEEE;
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: default;
+        }
+
+        /* 每個 entry (事件) 的基本樣式 */
+        .entry {
+            padding: 10px 30px 40px 30px;
+            width: 50%;
+            position: relative;
+            background-color: inherit;
+        }
+
+        /* 右邊的 entry 向右對齊 */
+        .entry--right {
+            margin-left: 50%;
+        }
+
+        /* entry 內容卡片 */
+        .entry__content {
+            padding: 20px 30px;
+            background-color: #EEEEEE;
+            position: relative;
+            border-radius: 4px;
+            cursor: default;
+            transition: all 0.3s ease 0s;
+            box-shadow: 5px 5px 0px 0px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 滑鼠懸停卡片時的背景變化 */
+        .entry__content:hover {
+            background-color: #FFFFFF;
+        }
+
+        /* 製作卡片左邊的連接線 (目前未顯示內容，但保留結構) */
+        .entry:before {
+            content: " ";
+            height: 0;
+            position: absolute;
+            top: 20px;
+            width: 0;
+            z-index: 1;
+        }
+
+        /* entry 的節點圓圈樣式 */
+        .entry:after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            right: -17px;
+            background-color: #EEEEEE;
+            border: 4px solid #3290B1;
+            top: 20px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        /* 調整右側 entry 節點的位置 */
+        .entry--right:after {
+            right: auto;
+            left: -16px;
+        }
+
+        /* 標題文字樣式 */
+        h2 {
+            color: #525252;
+            margin-bottom: 0.5em;
+            font-family: "Raleway", Helvetica, sans-serif;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* 內容段落文字樣式 */
+        p {
+            color: #686868;
+            font-family: "Raleway", Helvetica, sans-serif;
+            font-size: 15px;
+            line-height: 1.4;
+        }
+
+        /* 響應式設計，寬度小於 500px 時改為直式時間軸 */
+        @media all and (max-width: 500px) {
+            .timeline:after {
+                left: 33.75px;
+            }
+
+            .era {
+                text-align: left;
+                padding-left: 31.875px;
+            }
+
+            .entry {
+                width: 100%;
+                margin-left: 0;
+                padding-left: 64px;
+                padding-right: 20px;
+            }
+
+            .entry:before {
+                right: auto;
+                left: 56px;
+                margin-left: 0;
+            }
+
+            .entry:after {
+                left: 15px;
+            }
+        }
+    </style>
+
+    <!-- 字型與套件連結 -->
+    <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css'>
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css'>
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css'>
+    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Raleway:400,300,500,700'>
+</head>
+
+<body>
+
+    <!-- 第一個時間軸區塊 -->
+    <div class="timeline-wrap" style="background-color: #272727">
+        <ul class="timeline timeline--first">
+            <li class="era">
+                <h2 class="era__title">First Era</h2>
+            </li>
+            <li class="entry entry--left">
+                <div class="entry__content wow animated fadeIn" data-wow-duration="1s" data-wow-delay="0.5s">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+            <li class="entry entry--right">
+                <div class="entry__content wow animated fadeIn" data-wow-duration="1s" data-wow-delay="0.5s">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+            <li class="entry entry--left">
+                <div class="entry__content wow animated fadeIn" data-wow-duration="1s" data-wow-delay="0.5s">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 第二個時間軸區塊 -->
+    <div class="timeline-wrap" style="background-color: #222222">
+        <ul class="timeline">
+            <li class="era">
+                <h2 class="era__title">Second Era</h2>
+            </li>
+            <li class="entry entry--right">
+                <div class="entry__content wow animated fadeIn">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+            <li class="entry entry--left">
+                <div class="entry__content wow animated fadeIn">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+            <li class="entry entry--right">
+                <div class="entry__content wow animated fadeIn">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 最後一個時間軸區塊 -->
+    <div class="timeline-wrap" style="background-color: #272727">
+        <ul class="timeline">
+            <li class="era">
+                <h2 class="era__title">Last Era</h2>
+            </li>
+            <li class="entry entry--left">
+                <div class="entry__content wow animated fadeIn">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+            <li class="entry entry--right">
+                <div class="entry__content wow animated fadeIn">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+            <li class="entry entry--left">
+                <div class="entry__content wow animated fadeIn">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+            <li class="entry entry--right">
+                <div class="entry__content wow animated fadeIn">
+                    <h2>Bacon Ipsum</h2>
+                    <p>...（文字內容略）</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 載入外部 JavaScript 套件 -->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js'></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js'></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js'></script>
+
+    <script>
+        // 初始化 WOW.js 套件，讓動畫效果啟用
+        new WOW().init();
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rotate</title>
+    <style>
+        section {
+            border: 2px solid black;
+            padding: 10px;
+            margin: 10px;
+            height: 200px;
+        }
+
+        div {
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+            background-color: lightblue;
+            float: left;
+            margin: 0 50px;
+            transition: all 0.5s ease;
+        }
+
+        .rotate1:hover {
+            transform: rotate(45deg);
+        }
+
+        .rotate2:hover {
+            transform: rotate(-20deg);
+        }
+
+        .rotate3:hover {
+            transition: all 1.5s ease;
+            transform: rotateY(360deg);
+        }
+
+        section {
+            perspective: 600px;
+            /* 增加立體感 */
+        }
+
+        .rotate3 {
+            backface-visibility: hidden;
+            transform-style: preserve-3d;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>transform【變形】</h1>
+    <section>
+        <h2>rotate()</h2>
+        <div class="rotate1">順時針45度</div>
+        <div class="rotate2">逆時針20度</div>
+        <div class="rotate3">反轉</div>
+    </section>
+</body>
+
+</html>

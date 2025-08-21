@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC&display=swap');
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+    font-family: "LXGW WenKai Mono TC", monospace;
+    font-weight: 300;
+    font-style: normal;
+    font-optical-sizing: auto;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+
+body {
+    line-height: 1;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: '';
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Custom styles */
+
+header {
+    background-color: #c4c4c4;
+    width: 100%;
+    padding: 1rem;
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+
+header h1 i {
+    font-size: 1.2em;
+}
+
+nav {
+    background-color: #312f2f;
+}
+
+nav ul {
+    display: flex;
+    padding-left: 1rem;
+    list-style-type: none;
+}
+
+nav ul li a {
+    color: #c4c4c4;
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    display: block;
+}
+
+nav ul li a:hover {
+    background-color: #7a7a7a;
+}
+
+nav ul li a i {
+    font-size: 1.2em;
+}
+
+section.container {
+    display: flex;
+}
+
+section.left {
+    padding: 1.5rem;
+}
+
+section.left h2 {
+    padding-top: 1rem;
+    font-weight: 600;
+    font-size: 1.5em;
+}
+
+section.left h3 {
+    padding-top: 2rem;
+    padding-bottom: 0.5rem;
+    font-weight: 600;
+    font-size: 1.2em;
+}
+
+section.left ol {
+    list-style: decimal;
+    margin-left: 1.5em;
+}
+
+section.left ul {
+    list-style: disc;
+}
+
+section.left a {
+    color: blue;
+    line-height: 1.2rem;
+}
+
+section.left ul.skills {
+    padding-left: 1.5rem;
+}
+
+section.right {
+    padding: 1rem;
+}
+
+section.right p {
+    padding-bottom: 1rem;
+}
+
+.custom-map {
+    width: 300px;
+    height: 300px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 575.98px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    #curve_chart {
+        width: auto;
+    }
+
+    section.left {
+        width: 100%;
+    }
+
+    section.container {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    section.right h5 {
+        text-align: left;
+        font-weight: 500;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    .economy {
+        width: 100%;
+        padding-top: 1rem;
+    }
+
+    section.left img.industralization {
+    width: 80%;
+    padding-top: 1rem;
+}
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+    #curve_chart {
+        width: auto;
+    }
+
+    section.left {
+        width: 100%;
+    }
+
+    section.container {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    section.right h5 {
+        text-align: left;
+        font-weight: 500;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    .economy {
+        width: 100%;
+        padding-top: 1rem;
+    }
+
+    section.left img.industralization {
+    width: 70%;
+    padding-top: 1rem;
+}
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    #curve_chart {
+        width: auto;
+    }
+    section.left {
+        width: 100%;
+    }
+    section.container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    section.right h5 {
+        text-align: left;
+        font-weight: 500;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+    section.left img.industralization {
+    width: 50%;
+    padding-top: 1rem;
+}
+}
+
+@media (min-width: 992px) and (max-width: 1279.99px) {
+    #curve_chart {
+        width: 900px;
+        height: auto;
+    }
+    
+    section.container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    section.right h5 {
+        text-align: left;
+        font-weight: 500;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    section.left img.industralization {
+    width: 50%;
+    padding-top: 1rem;
+}
+}
+
+@media (min-width: 1280px) and (max-width: 1799.99px){
+    #curve_chart {
+        width: 900px;
+        height: 500px;
+    }
+
+    section.right {
+        width: 30%;
+    }
+    section.right h5 {
+        text-align: center;
+        ;
+        font-weight: bolder;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    section.left img.industralization {
+    width: 40%;
+    padding-top: 1rem;
+}
+}
+
+@media (min-width: 1800px){
+    #curve_chart {
+        width: 900px;
+        height: 500px;
+    }
+
+    section.right h5 {
+        text-align: center;
+        ;
+        font-weight: bolder;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    section.left img.industralization {
+    width: 40%;
+    padding-top: 1rem;
+}
+}

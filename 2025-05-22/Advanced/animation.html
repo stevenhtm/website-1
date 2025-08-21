@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3 animation</title>
+    <style>
+        .anim1 {
+            border: 2px solid black;
+            height: 200px;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        @keyframes light {
+
+            /* from {
+                background-color: yellow;
+            }
+
+            to {
+                background-color: red;
+            } */
+
+            0% {
+                background-color: yellow;
+            }
+
+            25% {
+                background-color: yellow;
+            }
+
+            50% {
+                background-color: yellow;
+            }
+
+            75% {
+                background-color: red;
+            }
+
+            100% {
+                background-color: red;
+            }
+        }
+
+
+        .box1 {
+            width: 150px;
+            height: 150px;
+            border: 1px solid black;
+            background-color: green;
+            border-radius: 50%;
+            animation-name: light;
+            animation-duration: 5s;
+            animation-timing-function: ease;
+            animation-delay: 2s;
+        }
+
+
+        .anim2 {
+            border: 2px solid black;
+            height: 200px;
+            margin: 10px;
+            padding: 10px;
+        }
+
+        @keyframes move {
+            from {
+                left: 20px;
+            }
+
+            to {
+                left: 500px;
+            }
+        }
+
+        .box2 {
+            width: 150px;
+            height: 150px;
+            border: 1px solid black;
+            background-color: lightgrey;
+            position: absolute;
+
+            animation-name: move;
+            animation-duration: 1s;
+            animation-timing-function: ease-in-out;
+            animation-direction: alternate;
+            animation-iteration-count: infinite;
+        }
+
+        .box2:hover {
+            animation-play-state: paused;
+        }
+
+        .anim3 {
+            border: 2px solid black;
+            height: 500px;
+            margin: 10px;
+            padding: 10px;
+        }
+
+        @keyframes myanim {
+            0% {
+                background-color: red;
+                top: 100px;
+                left: 30px;
+            }
+
+            25% {
+                background-color: yellow;
+                top: 100px;
+                left: 530px;
+            }
+
+            50% {
+                background-color: blue;
+                top: 500px;
+                left: 530px;
+            }
+
+            75% {
+                background-color: green;
+                top: 500px;
+                left: 30px;
+            }
+
+            100% {
+                background-color: red;
+                top: 100px;
+                left: 30px;
+            }
+        }
+
+        .box3 {
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+            position: absolute;
+
+            animation: myanim 4s ease-in-out alternate infinite;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>animation【動畫】</h1>
+    <!-- <section class="anim1">
+        <div class="box1"></div>
+    </section> -->
+    <!-- <section class="anim2">
+        <div class="box2"></div>
+    </section> -->
+    <section class="anim3">
+        <div class="box3"></div>
+    </section>
+</body>
+
+</html>

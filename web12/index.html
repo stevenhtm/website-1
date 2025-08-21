@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <style>
+    :root {
+      --main-color: #5e9ca0;
+      --accent-color: #4a9d7b;
+      --text-highlight: #77c8a3;
+      --bg-light: #f5f7f8;
+      --bg-dark: #2f4f4f;
+      --text-dark: #333;
+      --font-header: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to bottom, var(--main-color), #f0f0f0);
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+      color: white;
+      font-family: PixelifySans, 'Segoe UI', sans-serif;
+      text-shadow: 0 0 5px black;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #eee;
+    }
+
+    nav.menu {
+      background: var(--accent-color);
+      padding: 10px 0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .menu ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 20px;
+      border-radius: 25px;
+      background-color: rgba(255, 255, 255, 0.1);
+      transition: background-color 0.3s;
+    }
+
+    .menu a:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .contain {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    h2 {
+      color: var(--accent-color);
+      border-left: 6px solid var(--text-highlight);
+      padding: 10px 15px;
+      margin-top: 40px;
+      font-size: 1.8rem;
+    }
+
+    h3 {
+      background-color: #e0f7ef;
+      padding: 10px 15px;
+      border-left: 5px solid #ff705b;
+      border-radius: 8px;
+      color: #ff705b;
+      margin-top: 30px;
+    }
+
+    img.imgL,
+    img.imgR {
+      max-width: 45%;
+      height: auto;
+      border-radius: 10px;
+      margin: 0 20px 20px 0;
+      display: block;
+    }
+
+    .imgR {
+      float: right;
+    }
+
+    .imgL {
+      float: left;
+    }
+
+    .imgRad {
+      border-radius: 50%;
+      display: block;
+      margin: 30px auto;
+      border: 3px solid var(--main-color);
+    }
+
+    .clearfix::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    .more {
+      text-align: right;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .more a::after {
+      content: url(/web03/images/ico_arrow.png);
+      margin-left: 5px;
+    }
+
+    a[href^="mailto"]::after {
+      content: url(/web03/images/ico_mail.png);
+      margin-left: 5px;
+    }
+
+    a[href*="com"]::after {
+      content: url(/web03/images/ico_blank.png);
+      margin-left: 5px;
+    }
+
+    footer {
+      background-color: var(--bg-dark);
+      color: #eee;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    dl {
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    dt {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    dd {
+      margin-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    @media screen and (max-width: 768px) {
+      img.imgL,
+      img.imgR {
+        float: none;
+        margin: 0 auto 20px;
+        display: block;
+        max-width: 90%;
+      }
+
+      .contain {
+        padding: 20px 15px;
+      }
+    }
+  </style>
+    <title>本週上映新片</title>
+</head>
+
+<body>
+    <main>
+        <header>
+            <h1>本週上映新片</h1>
+            <p>2025-05-14 本週上映電影</p>
+        </header>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="#new-movie">本週新片</a></li>
+                <li><a href="#movie-list">本週上映電影</a></li>
+                <li><a href="#movie-schedule">台中電影場次查詢</a></li>
+            </ul>
+        </nav>
+    </main>
+
+    <div class="contain">
+        <section id="new-movie">
+            <h2>本週新片</h2>
+            <div>
+                <p>《不可能的任務：最終清算》由曾經執導2015年《不可能的任務：失控國度》、2018年《不可能的任務：全面瓦解》以及2022年《不可能的任務：致命清算
+                    第一章》的克里斯多夫麥奎瑞第四度執導，湯姆克魯斯繼續飾演經典角色伊森韓特，這次，伊森不只要面對過去的種種，還將迎來前所未有的考驗，這是一場關乎信念與命運的抉擇。</p>
+
+                <p>《絕命終結站 血脈》故事描述大學生史黛芬妮飽受反覆出現的暴力惡夢所困擾，於是決定回到家鄉，尋找唯一可能打破這個循環的人，並拯救家人免於無法避免的可怕厄運。</p>
+
+                <p>《愛在他鄉》約翰克勞利執導的《此刻的我們》，由《奧本海默》佛蘿倫絲普伊、《蜘蛛人：無家日》安德魯加菲爾德、《安眠書店》亞當詹姆斯主演。兩人的邂逅改變了彼此的人生。然而在兩人墜入愛河、共結連理後，突如其來的真相也將撼動他們幸福的生活……。
+                </p>
+
+                <p>《老派》改編自日本名導北野武首部原作愛情小說，日本票房12.2億日幣，《來自雪國的遺書》二宮和也、《阿淺來了》波瑠、《首》桐谷健太、《電影版 X光室的奇蹟》濱野謙太主演，不論發生什麼事，我都想見你。
+                </p>
+
+                <p>法國女導演莉亞多梅納克的首部電影--《第一夫人的逆襲》，凱薩琳丹妮芙主演，飾演前法國第一夫人貝娜黛特·席哈克，其他演員包括法國影帝米謝維耶莫茲以及凱薩獎男星德尼波達里戴斯等。</p>
+
+                <p>《殭屍合唱團：夢想未完》紀錄了英國迷幻流行傳奇樂團「殭屍合唱團」的非凡旅程，他們憑藉歌曲〈She’s Not There〉，成為繼披頭四之後首支登上美國排行榜冠軍的英國樂團。</p>
+            </div>
+        </section>
+        <section id="movie-list" class="clear">
+            <h2>本週上映電影</h2>
+            <section class="clearfix">
+                <h3>不可能的任務：最終清算</h3>
+                <img src="https://www.vscinemas.com.tw/upload/film/film_20250414002.jpg" alt="不可能的任務：最終清算" class="imgL">
+                <p>
+                    片名：不可能的任務：最終清算<br />
+                    導演：克里斯多弗麥奎里<br />
+                    演員：湯姆克魯斯、漢娜沃丁厄姆、Tramell Tillman<br />
+                    類型：動作<br />
+                    片長：2 時 49 分<br />
+                    上映日期：2025-05-17<br />
+                    分級：輔導級<br />
+                    簡介：「每一個選擇，每一項任務，導致了這一切。」伊森不只要面對過去的種種，還將迎來前所未有的考驗，這是一場關乎信念與命運的抉擇。<br />
+                </p>
+                <p class="more"><a href="https://www.showtimes.com.tw/programs/11832" target="_blank">更多介紹</a></p>
+            </section>
+            <section class="clearfix">
+                <h3>絕命終結站 血脈</h3>
+                <img src="https://www.vscinemas.com.tw/upload/film/film_20250425001.jpg" alt="絕命終結站 血脈" class="imgR">
+                <p>
+                    導演：Zach Lipovsky、Adam B. Stein<br />
+                    演員：東尼陶德<br />
+                    類型：暴力、驚悚<br />
+                    片長：1 時 50 分<br />
+                    上映日期：2025-05-14<br />
+                    分級：限制級<br />
+                    簡介：故事描述大學生史黛芬妮飽受反覆出現的暴力惡夢所困擾，於是決定回到家鄉，尋找唯一可能打破這個循環的人，並拯救家人免於無法避免的可怕厄運。<br />
+                </p>
+                <p class="more"><a href="https://www.showtimes.com.tw/programs/11849" target="_blank">更多介紹</a></p>
+            </section>
+        </section>
+
+        <section id="movie-schedule">
+            <h2>台中電影場次查詢</h2>
+            <img src="/web03/images/tmg.png" alt="台中電影場次查詢" height="250" width="250" class="imgRad">
+            <dl>
+                <dt>威秀影城</dt>
+                <dd><a href="https://www.vscinemas.com.tw/ShowTimes/"
+                        target="_blank">https://www.vscinemas.com.tw/ShowTimes/</a></dd>
+                <dt>秀泰影城</dt>
+                <dd><a href="https://www.showtimes.com.tw/ticketing">https://www.showtimes.com.tw/ticketing</a></dd>
+                <dt>王牌映画影城</dt>
+                <dd><a href="https://www.acecinema.com.tw/movie/all">https://www.acecinema.com.tw/movie/all</a></dd>
+                <dt>台中豐原in89豪華影城</dt>
+                <dd><a
+                        href="https://www.in89cinemax.com/film_list.aspx?TheaterId=15#">https://www.in89cinemax.com/film_list.aspx?TheaterId=15#</a>
+                </dd>
+            </dl>
+        </section>
+    </div>
+
+    <footer>
+        <p>Copyright © 2025 Web All Rights Reserved.</p>
+        <p>本網站內容僅供參考，實際上映時間及場次請以各大影城公告為準。</p>
+    </footer>
+</body>
+
+</html>

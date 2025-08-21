@@ -1,0 +1,21 @@
+@media screen and (orientation: portrait) and (max-width:768px){
+    body{
+        background-color: lightgreen;
+    }
+}
+
+@media screen and (orientation: portrait){
+    body{
+        background-color: lightblue;
+    }
+}
+
+@media screen and (orientation: landscape){
+    body{
+        background-color: lightpink;
+    }
+}
+
+h1 {
+    font-size: 20vh;
+}

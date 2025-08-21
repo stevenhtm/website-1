@@ -1,0 +1,52 @@
+@charset "UTF-8";
+/* CSS Document */
+
+*{
+  margin:0;
+  padding:0;
+}
+ul {
+  list-style: none;
+}
+#wrap{
+  width:800px;
+  margin:30px auto;
+  background-color: beige;
+}
+
+#header{
+  background-color: lightpink;
+}
+
+.content{
+  width: 580px;
+  background-color: orange;
+  float: left;
+  /* padding: 3px; */
+  border: 3px solid orange;
+  box-sizing: border-box;  
+}
+
+#side{
+  background-color: skyblue;
+  width:200px;
+  float: left;
+}
+
+#main{
+  background-color: palegreen;
+  width:360px;
+  display: block; /*for IE11*/
+  float: right;
+}
+
+#navi{
+  background-color: plum;
+  width:200px;
+  float: right;
+}
+
+#footer{
+  background-color: gold;
+  clear: both;
+}

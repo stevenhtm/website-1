@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 通用類別 Utilities</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="myall.css">
+    <style>
+        .box1 {
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            margin: 10px;
+        }
+
+        .box2 {
+            width: 100px;
+            height: 100px;
+            background-color: grey;
+            margin: 10px;
+        }
+
+        .box3 {
+            width: 100px;
+            height: 100px;
+            background-color: white;
+            margin: 10px;
+            display: flex;
+            justify-content: center;
+            /* 水平置中 */
+            align-items: center;
+            /* 垂直置中 */
+            text-align: center;
+        }
+
+        .box4 {
+            width: 160px;
+            height: 50px;
+            background-color: white;
+            margin: 10px;
+        }
+
+        .text-bg-code {
+            background-color: #ececec;
+            color: black;
+        }
+
+        .demo {
+            width: 500px;
+            height: 500px;
+            background-color: darkgray;
+        }
+
+        .box5 {
+            width: 100px;
+            height: 100px;
+            background-color: black;
+            color: antiquewhite;
+            text-align: center;
+            display: flex;
+            /* 啟用 flex 容器 */
+            justify-content: center;
+            /* 水平置中 */
+            align-items: center;
+            /* 垂直置中 */
+        }
+
+        #show-img {
+            transition: opacity 0.3s ease-in-out;
+        }
+
+        .thumbnail-active {
+            outline: 5px solid #f00;
+            /* 紅色邊框 */
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="bg-info" style="height: 2000px;">
+			<div class="row h-100">
+				<div class="col-4">
+					<ul class="list-group sticky-top">
+						<li class="list-group-item">Lorem ipsum dolor sit amet.</li>
+						<li class="list-group-item">Lorem ipsum dolor sit amet.</li>
+						<li class="list-group-item">Lorem ipsum dolor sit amet.</li>
+						<li class="list-group-item">Lorem ipsum dolor sit amet.</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+
+        <div class="display-5 fw-900">1.border</div>
+
+        <div class="row py-4 bg-secondary">
+            <div class="display-6 fw-500">border（邊框）</div>
+            <div class="box1 border"></div>
+            <div class="box1 border-top"></div>
+            <div class="box1 border-bottom"></div>
+            <div class="box1 border-start"></div>
+            <div class="box1 border-end"></div>
+
+            <div class="display-6 fw-500">border-0（移除邊框）</div>
+            <div class="box1 border"></div>
+            <div class="box1 border border-0"></div>
+            <div class="box1 border border-start-0"></div>
+            <div class="box1 border border-top-0"></div>
+            <div class="box1 border border-top-0 border-start-0"></div>
+
+            <div class="display-6 fw-500">border-x（邊框寬度和顏色）</div>
+            <div class="box1 border"></div>
+            <div class="box1 border border-1 border-black"></div>
+            <div class="box1 border border-2 border-danger"></div>
+            <div class="box1 border border-3 border-dark"></div>
+            <div class="box1 border border-4 border-success"></div>
+            <div class="box1 border border-5 border-warning"></div>
+
+            <div class="display-6 fw-500">rounded（邊框圓角）</div>
+            <div class="box1 border border-3 border-dark"></div>
+            <div class="box1 border border-3 border-dark rounded"></div>
+            <div class="box1 border border-3 border-dark rounded-5"></div>
+            <div class="box1 border border-3 border-dark rounded-bottom"></div>
+            <div class="box1 border border-3 border-dark rounded-circle"></div>
+            <div class="box2 border border-3 border-dark rounded-pill"></div>
+        </div>
+
+        <div class="display-5 fw-900">2.文字顏色</div>
+        <div class="row py-4 bg-light">
+            <div class="display-6 text-primary">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6 text-danger">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6 text-warning">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6"><a href="#" class="link-success">影視本文提問，主角。</a></div>
+
+            <div class="display-6 text-bg-primary">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6 text-bg-danger">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6 text-bg-warning">魅力教學開關證券，見面人體上市裝修，一。</div>
+        </div>
+
+        <div class="display-5 fw-900">3.display(d-inline & d-block)</div>
+        <div class="display-6 text-bg-info">display</div>
+        <div class="display-6 text-bg-info d-inline">display</div>
+        <div class="display-6 text-bg-info d-inline">display</div>
+        <div class="display-6 text-bg-info d-inline">display</div>
+        <hr>
+        <span class="display-6 text-bg-secondary">display</span>
+        <span class="display-6 text-bg-secondary d-block">display</span>
+
+        <div class="display-6 fw-900">行動版隱藏，電腦版顯示</div>
+        <span class="display-6 text-bg-danger d-none d-lg-block">數量深刻羅東誠信集中引導，中有後來但在。</span>
+
+        <div class="display-5 fw-900">4.interactions(滑鼠互動)</div>
+        <p class="display-6 user-select-all">滑鼠互動</p>
+        <p class="display-6 user-select-auto">滑鼠互動</p>
+        <p class="display-6 user-select-none">滑鼠互動</p>
+        <hr>
+        <p class="display-6 user-select-none">滑鼠互動<a href="#" class="pe-none">滑鼠互動</a>滑鼠互動</p>
+        <p class="display-6 user-select-none">滑鼠互動<a href="#" class="pe-auto">滑鼠互動</a>滑鼠互動</p>
+
+        <div class="display-5 fw-900">5.overflow(溢出)</div>
+        <div class="row">
+            <div class="box3">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+            <div class="box3 overflow-auto">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+            <div class="box3 overflow-visible">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+            <div class="box3 overflow-hidden">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+            <div class="box3 overflow-scroll">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+        </div>
+
+        <div class="display-5 fw-900 p-3">5-1.overflow(滑動選單)</div>
+        <div class="w-100 py-3">
+            <ul class="d-flex list-unstyled justify-content-between flex-nowrap overflow-auto">
+                <li class="text-bg-warning p-3 text-nowrap me-1">01-選單選單</li>
+                <li class="text-bg-warning p-3 text-nowrap me-1">02-選單選單</li>
+                <li class="text-bg-warning p-3 text-nowrap me-1">03-選單選單</li>
+                <li class="text-bg-warning p-3 text-nowrap me-1">04-選單選單</li>
+                <li class="text-bg-warning p-3 text-nowrap me-1">05-選單選單</li>
+            </ul>
+        </div>
+
+
+    </div>
+
+    <hr class="w-100" style="
+    height: 6px; 
+    color: inherit;
+    background-color: rgb(0, 0, 0); 
+    border: none;
+    ">
+
+    <div class="container">
+        <div class="display-5 fw-900">1.border</div>
+
+        <div class="row py-4 bg-secondary text-center">
+            <div class="display-6 fw-500 w-100 mb-3">border（邊框）</div>
+
+            <div class="col">
+                <div class="box2 border"></div>
+            </div>
+            <div class="col">
+                <div class="box2 border-top"></div>
+            </div>
+            <div class="col">
+                <div class="box2 border-bottom"></div>
+            </div>
+            <div class="col">
+                <div class="box2 border-start"></div>
+            </div>
+            <div class="col">
+                <div class="box2 border-end"></div>
+            </div>
+        </div>
+
+        <div class="row py-4 bg-light text-center">
+            <div class="display-6 fw-500 w-100 mb-3">border-0（移除邊框）</div>
+            <div class="col">
+                <div class="box2 bg-primary border-3 border-dark mx-auto border"></div>
+                <div>border</div>
+            </div>
+            <div class="col">
+                <div class="box2 bg-primary border-3 border-dark border-0"></div>
+                <div>border-0</div>
+            </div>
+            <div class="col">
+                <div class="box2 bg-primary border-3 border-dark border border-start-0"></div>
+                <div>border-start-0</div>
+            </div>
+            <div class="col">
+                <div class="box2 bg-primary border-3 border-dark border border-top-0"></div>
+                <div>border-top-0</div>
+            </div>
+            <div class="col">
+                <div class="box2 bg-primary border-3 border-dark border border-top-0 border-start-0"></div>
+                <div>top-0 + start-0</div>
+            </div>
+        </div>
+
+        <div class="row text-center bg-light py-3">
+            <div class="display-6 fw-500 w-100 mb-3">border-x（邊框寬度和顏色）</div>
+            <div class="col">
+                <div class="box3 border"></div>
+                <div>border</div>
+            </div>
+            <div class="col">
+                <div class="box3 border border-1 border-black"></div>
+                <div>border-1 black</div>
+                <div class="fw-light">預設邊框（<span class="text-bg-code">1px solid #dee2e6</span>，灰色細框）
+                </div>
+            </div>
+            <div class="col">
+                <div class="box3 border border-2 border-danger"></div>
+                <div>border-2 danger</div>
+            </div>
+            <div class="col">
+                <div class="box3 border border-3 border-dark"></div>
+                <div>border-3 dark</div>
+            </div>
+            <div class="col">
+                <div class="box3 border border-4 border-success"></div>
+                <div>border-4 success</div>
+            </div>
+            <div class="col">
+                <div class="box3 border border-5 border-warning"></div>
+                <div>border-5 warning</div>
+            </div>
+        </div>
+
+        <div class="row text-center bg-light py-3">
+            <div class="display-6 fw-500 w-100 mb-3">rounded（邊框圓角）</div>
+            <div class="col">
+                <div class="box1 border border-3 border-dark"></div>
+                <div>直角</div>
+            </div>
+            <div class="col">
+                <div class="box1 border border-3 border-dark rounded"></div>
+                <div>rounded</div>
+            </div>
+            <div class="col">
+                <div class="box1 border border-3 border-dark rounded-5"></div>
+                <div>rounded-5</div>
+            </div>
+            <div class="col">
+                <div class="box1 border border-3 border-dark rounded-bottom"></div>
+                <div>rounded-bottom</div>
+            </div>
+            <div class="col">
+                <div class="box1 border border-3 border-dark rounded-circle"></div>
+                <div>rounded-circle</div>
+            </div>
+            <div class="col">
+                <div class="box2 border border-3 border-dark rounded-pill"></div>
+                <div>rounded-pill</div>
+            </div>
+        </div>
+
+        <div class="display-5 fw-bold mb-4">2. 文字顏色</div>
+        <div class="row row-cols-1 g-3 bg-light p-4">
+            <div class="display-6 text-primary">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6 text-danger">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6 text-warning">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6"><a href="#" class="link-success text-decoration-none">影視本文提問，主角。</a></div>
+
+            <div class="display-6 text-bg-primary p-2 rounded">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6 text-bg-danger p-2 rounded">魅力教學開關證券，見面人體上市裝修，一。</div>
+            <div class="display-6 text-bg-warning p-2 rounded">魅力教學開關證券，見面人體上市裝修，一。</div>
+        </div>
+
+        <div class="display-5 fw-900">3.display(d-inline & d-block)</div>
+        <div class="display-6 text-bg-info">display</div>
+        <div class="display-6 text-bg-info d-inline">display</div>
+        <div class="display-6 text-bg-info d-inline">display</div>
+        <div class="display-6 text-bg-info d-inline">display</div>
+        <hr>
+        <span class="display-6 text-bg-secondary">display</span>
+        <span class="display-6 text-bg-secondary d-block">display</span>
+
+        <div class="display-6 fw-900">行動版隱藏，電腦版顯示</div>
+        <span class="display-6 text-bg-danger d-none d-lg-block">數量深刻羅東誠信集中引導，中有後來但在。</span>
+
+        <div class="display-5 fw-900">4.interactions(滑鼠互動)</div>
+        <p class="display-6 user-select-all">滑鼠互動</p>
+        <p class="display-6 user-select-auto">滑鼠互動</p>
+        <p class="display-6 user-select-none">滑鼠互動</p>
+        <hr>
+        <p class="display-6 user-select-none">滑鼠互動<a href="#" class="pe-none">滑鼠互動</a>滑鼠互動</p>
+        <p class="display-6 user-select-none">滑鼠互動<a href="#" class="pe-auto">滑鼠互動</a>滑鼠互動</p>
+
+        <div class="display-5 fw-900">5.overflow(溢出)</div>
+        <div class="row">
+            <div class="box3">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+            <div class="box3 overflow-auto">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+            <div class="box3 overflow-visible">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+            <div class="box3 overflow-hidden">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+            <div class="box3 overflow-scroll">一部分一套對付協議版權所有，恐怕漸漸說。</div>
+        </div>
+
+        <div class="display-5 fw-900 p-3">5-1.overflow(滑動選單)</div>
+        <div class="w-100 py-3">
+            <ul class="d-flex list-unstyled justify-content-between flex-nowrap overflow-auto">
+                <li class="text-bg-warning p-3 text-nowrap me-1">01-選單選單</li>
+                <li class="text-bg-warning p-3 text-nowrap me-1">02-選單選單</li>
+                <li class="text-bg-warning p-3 text-nowrap me-1">03-選單選單</li>
+                <li class="text-bg-warning p-3 text-nowrap me-1">04-選單選單</li>
+                <li class="text-bg-warning p-3 text-nowrap me-1">05-選單選單</li>
+            </ul>
+        </div>
+
+        <div class="display-5 fw-900 p-3">5-2.overflow(相片牆)</div>
+        <img src="https://picsum.photos/800/600?image=1" class="img-fluid" id="show-img">
+        <div class="w-100 py-3">
+            <ul class="d-flex list-unstyled justify-content-between flex-nowrap overflow-auto" id="show-img-details">
+                <li class="text-bg-warning p-1 text-nowrap me-1">
+                    <img src="https://picsum.photos/800/600?image=1" class="img-fluid">
+                </li>
+                <li class="text-bg-warning p-1 text-nowrap me-1">
+                    <img src="https://picsum.photos/800/600?image=2" class="img-fluid">
+                </li>
+                <li class="text-bg-warning p-1 text-nowrap me-1">
+                    <img src="https://picsum.photos/800/600?image=3" class="img-fluid">
+                </li>
+                <li class="text-bg-warning p-1 text-nowrap me-1">
+                    <img src="https://picsum.photos/800/600?image=4" class="img-fluid">
+                </li>
+                <li class="text-bg-warning p-1 text-nowrap me-1">
+                    <img src="https://picsum.photos/800/600?image=5" class="img-fluid">
+                </li>
+            </ul>
+        </div>
+
+        <div class="display-5 fw-900 p-5">6.position(定位)</div>
+        <div class="demo position-relative">
+            <div class="box5 position-absolute top-0 start-0">top-0 <br>start-0</div>
+            <div class="box5 position-absolute top-0 start-50">top-0<br>start-50</div>
+            <div class="box5 position-absolute top-0 start-100">top-0<br>start-100</div>
+            <div class="box5 position-absolute top-50 start-0">top-50<br>start-0</div>
+            <div class="box5 position-absolute top-50 start-50">top-50<br>start-50</div>
+            <div class="box5 position-absolute top-50 start-100">top-50<br>start-100</div>
+            <div class="box5 position-absolute top-100 start-0">top-100<br>start-0</div>
+            <div class="box5 position-absolute top-100 start-50">top-100<br>start-50</div>
+            <div class="box5 position-absolute top-100 start-100">top-100<br>start-100</div>
+        </div>
+
+        <div class="display-5 fw-900 m-5 p-5">6-1.position(置中定位)</div>
+        <div class="demo position-relative">
+            <div class="box5 position-absolute top-0 start-0 translate-middle">top-0<br>start-0</div>
+            <div class="box5 position-absolute top-0 start-50 translate-middle">top-0<br>start-50</div>
+            <div class="box5 position-absolute top-0 start-100 translate-middle">top-0<br>start-100</div>
+            <div class="box5 position-absolute top-50 start-0 translate-middle">top-50<br>start-0</div>
+            <div class="box5 position-absolute top-50 start-50 translate-middle">top-50<br>start-50</div>
+            <div class="box5 position-absolute top-50 start-100 translate-middle">top-50<br>start-100</div>
+            <div class="box5 position-absolute top-100 start-0 translate-middle">top-100<br>start-0</div>
+            <div class="box5 position-absolute top-100 start-50 translate-middle">top-100<br>start-50</div>
+            <div class="box5 position-absolute top-100 start-100 translate-middle">top-100<br>start-100</div>
+        </div>
+
+        <div class="display-5 fw-900 m-5">6-2.position(貼齊格線)</div>
+		<div class="demo position-relative">
+			<div class="box5 position-absolute top-0 start-0">top-0<br>start-0</div>
+			<div class="box5 position-absolute top-0 start-50 translate-middle-x">top-0<br>start-50<br>translate-middle-x</div>
+			<div class="box5 position-absolute top-0 end-0">top-0<br>end-0</div>
+			<div class="box5 position-absolute top-50 start-0 translate-middle-y">top-50<br>start-0<br>translate-middle-y</div>
+			<div class="box5 position-absolute top-50 start-50 translate-middle">top-50<br>start-50<br>translate-middle</div>
+			<div class="box5 position-absolute top-50 end-0 translate-middle-y">top-50<br>end-0<br>translate-middle-y</div>
+			<div class="box5 position-absolute bottom-0 start-0">bottom-0<br>start-0</div>
+			<div class="box5 position-absolute bottom-0 start-50 translate-middle-x">bottom-0<br>start-50<br>translate-middle-x</div>
+			<div class="box5 position-absolute bottom-0 end-0">bottom-0<br>end-0</div>
+		</div>
+		
+		<div class="display-5 fw-900 m-5">6-3.position(範列練習)</div>
+		<div>
+			<button type="button" class="btn btn-primary position-relative">
+			Mails <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill text-bg-secondary">+99 <span class="visually-hidden">unread messages</span></span>
+			</button>
+		</div>
+
+		<div class="position-relative m-4">
+		    <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" style="height: 1px;">
+			    <div class="progress-bar" style="width: 50%"></div>
+			</div>
+
+			<button type="button" class="position-absolute top-0 start-0 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 2rem; height:2rem;">1</button>
+
+			<button type="button" class="position-absolute top-0 start-50 translate-middle btn btn-sm btn-primary rounded-pill" style="width: 2rem; height:2rem;">2</button>
+
+			<button type="button" class="position-absolute top-0 start-100 translate-middle btn btn-sm btn-secondary rounded-pill" style="width: 2rem; height:2rem;">3</button>
+		</div>
+
+        <div class="display-5 fw-900 m-5">7.fixed(固定)</div>
+		<!-- <div class="bg-primary fixed-top">固定上方</div> -->
+		<div class="bg-success fixed-bottom">固定下方</div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<script>
+    // 滑鼠移到元素上方時觸發
+    /*
+    document.addEventListener("DOMContentLoaded", function () {
+        const thumbnaiImage = document.querySelectorAll("#show-img-details li img");
+        const mainImage = document.getElementById("show-img");
+
+        thumbnaiImage.forEach(function (img) {
+            img.addEventListener("mouseover", function () {
+                const newImageSrc = this.getAttribute("src");
+                console.log(newImageSrc);
+                mainImage.setAttribute("src", newImageSrc);
+            });
+        });
+    });
+    */
+
+    // 滑鼠點擊 + 手指觸碰（針對手機）
+    /*
+    document.addEventListener("DOMContentLoaded", function () {
+        const thumbnaiImage = document.querySelectorAll("#show-img-details li img");
+        const mainImage = document.getElementById("show-img");
+
+        thumbnaiImage.forEach(function (img) {
+            // 滑鼠點擊
+            img.addEventListener("click", changeMainImage);
+            // 手指觸碰（針對手機）
+            img.addEventListener("touchstart", changeMainImage);
+        });
+
+        function changeMainImage(e) {
+            const newImageSrc = this.getAttribute("src");
+            mainImage.setAttribute("src", newImageSrc);
+        }
+    });
+    */
+
+   document.addEventListener("DOMContentLoaded", function () {
+        const thumbnaiImage = document.querySelectorAll("#show-img-details li img");
+        const mainImage = document.getElementById("show-img");
+
+        thumbnaiImage.forEach(function (img) {
+            img.addEventListener("click", function () {
+                const newImageSrc = this.getAttribute("src");
+
+                // ✅ 1. 淡出主圖
+                mainImage.style.opacity = 0;
+
+                // ✅ 2. 換圖並淡入
+                setTimeout(() => {
+                    mainImage.setAttribute("src", newImageSrc);
+                    mainImage.style.opacity = 1;
+                }, 200);
+
+                // ✅ 3. 清除舊的 active 樣式，新增現在這張
+                thumbnaiImage.forEach(i => i.classList.remove("thumbnail-active"));
+                this.classList.add("thumbnail-active");
+            });
+        });
+    });
+</script>
+
+</html>

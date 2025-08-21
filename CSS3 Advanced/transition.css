@@ -1,0 +1,65 @@
+section{
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    height: 400px;
+}
+
+div{
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+    border: 1px solid black;
+    
+    /* transition-duration: 1s;
+    transition-property: width height background-color;
+    transition-timing-function: ease;
+    transition-delay: 1s; */
+
+    transition: 1s width ease 0s,
+                1s height ease 1s,
+                1s background-color ease 2s;
+}
+
+div:hover{
+    width: 400px;
+    height: 400px;
+    background-color: lightseagreen;
+}
+
+.timing{
+    list-style-type: none;
+}
+
+.timing li{
+    background-color: lightcoral;
+    width: 100px;
+    padding: 10px;
+    margin: 10px;
+    position: relative;
+    left: 0;
+}
+
+.timing:hover li{
+    left: 800px;
+}
+
+.t1{
+    transition: 2s left ease;
+}
+
+.t2{
+    transition: 2s left linear;
+}
+
+.t3{
+    transition: 2s left ease-in;
+}
+
+.t4{
+    transition: 2s left ease-out;
+}
+
+.t5{
+    transition: 2s left ease-in-out;
+}

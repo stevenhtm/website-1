@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>本週上映新片</title>
+    
+</head>
+<body>
+    <main>
+        <header>
+            <h1>本週上映新片</h1>
+            <p>2025-04-17 本週上映電影</p>
+        </header>
+    </main>
+
+    <div class="contain">
+        <form action="">
+            <p><b>※為必填項目</b></p>
+            <table border="1">
+                <caption>電影資訊</caption>
+                <tr>
+                    <th>片名</th>
+                    <td><input type="text" name="movie_name" required></td>
+                </tr>
+                <tr>
+                    <th>類型</th>
+                    <td><select name="movie_type" required>
+                        <option value="action">動作</option>
+                        <option value="comedy">喜劇</option>
+                        <option value="drama">劇情</option>
+                        <option value="horror">恐怖</option>
+                        <option value="romance">愛情</option>
+                        <option value="sci-fi">科幻</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <th>推薦指數</th>
+                    <td>
+                        <input type="checkbox" name="rating" value="1">1星
+                        <input type="checkbox" name="rating" value="2">2星
+                        <input type="checkbox" name="rating" value="3">3星
+                        <input type="checkbox" name="rating" value="4">4星
+                        <input type="checkbox" name="rating" value="5">5星
+                    </td>
+                </tr>
+                <tr>
+                    <th>電影海報*</th>
+                    <td><input type="file" name="movie_poster" accept="image/*" required></td>
+                </tr>
+            </table>
+            <table border="1">
+                <caption>放映資訊</caption>
+                <tr>
+                    <th>放映日期</th>
+                    <td><input type="date" name="release_date" required></td>
+                </tr>
+                <tr>
+                    <th>預告片：</th>
+                    <td><input type="url" name="trailer_url" placeholder="https://example.com/trailer" required></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+    <footer>
+        <p>Copyright © 2025 Web All Rights Reserved.</p>
+        <p>本網站內容僅供參考，實際上映時間及場次請以各大影城公告為準。</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC&display=swap');
+
+@import 'reset';
+/* Custom styles */
+@import "./header";
+
+@mixin flexbox($flexDirection: row, $justifyContent: center, $alignItems: start) {
+    display: flex;
+    flex-direction: $flexDirection;
+    justify-content: $justifyContent;
+    align-items: $alignItems;
+}
+
+
+nav {
+    background-color: #312f2f;
+
+    ul {
+        display: flex;
+        padding-left: 1rem;
+        list-style-type: none;
+
+        li {
+            a {
+                color: #c4c4c4;
+                text-decoration: none;
+                padding: 0.5rem 0.75rem;
+                display: block;
+
+                &:hover {
+                    background-color: #7a7a7a;
+                }
+
+                i {
+                    font-size: 1.2em;
+                }
+            }
+        }
+    }
+}
+
+section.container {
+    display: flex;
+}
+
+section.left {
+    padding: 1.5rem;
+
+    h2 {
+        padding-top: 1rem;
+        font-weight: 600;
+        font-size: 1.5rem;
+    }
+
+    h3 {
+        padding-top: 2rem;
+        padding-bottom: 0.5rem;
+        font-weight: 600;
+        font-size: 1.2em;
+    }
+
+    ol {
+        list-style: decimal;
+        margin-left: 1.5em;
+    }
+
+    ul {
+        list-style: disc;
+    }
+
+    a {
+        color: blue;
+        line-height: 1.2rem;
+    }
+
+    ul.skills {
+        padding-left: 1.5rem;
+    }
+}
+
+section.right {
+    padding: 1rem;
+
+    p {
+        padding-bottom: 1rem;
+    }
+
+    div {
+        .links1 {
+            @include flexbox(row, center, end);
+        }
+
+        .links2 {
+            @include flexbox(column, end, start);
+        }
+    }
+}
+
+.custom-map {
+    width: 300px;
+    height: 300px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.test {
+    $num: 1024px;
+    width: $num;
+    height: $num * 3 / 4;
+}
+
+@media (max-width: 575.98px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    #curve_chart {
+        width: auto;
+    }
+
+    section.left {
+        width: 100%;
+    }
+
+    section.container {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    section.right h5 {
+        text-align: left;
+        font-weight: 500;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    .economy {
+        width: 100%;
+        padding-top: 1rem;
+    }
+
+    section.left img.industralization {
+        width: 80%;
+        padding-top: 1rem;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+    #curve_chart {
+        width: auto;
+    }
+
+    section.left {
+        width: 100%;
+    }
+
+    section.container {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    section.right h5 {
+        text-align: left;
+        font-weight: 500;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    .economy {
+        width: 100%;
+        padding-top: 1rem;
+    }
+
+    section.left img.industralization {
+        width: 70%;
+        padding-top: 1rem;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    #curve_chart {
+        width: auto;
+    }
+
+    section.left {
+        width: 100%;
+    }
+
+    section.container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    section.right h5 {
+        text-align: left;
+        font-weight: 500;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    section.left img.industralization {
+        width: 50%;
+        padding-top: 1rem;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1279.99px) {
+    #curve_chart {
+        width: 900px;
+        height: auto;
+    }
+
+    section.container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    section.right h5 {
+        text-align: left;
+        font-weight: 500;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    section.left img.industralization {
+        width: 50%;
+        padding-top: 1rem;
+    }
+}
+
+@media (min-width: 1280px) and (max-width: 1799.99px) {
+    #curve_chart {
+        width: 900px;
+        height: 500px;
+    }
+
+    section.right {
+        width: 30%;
+    }
+
+    section.right h5 {
+        text-align: center;
+        ;
+        font-weight: bolder;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    section.left img.industralization {
+        width: 40%;
+        padding-top: 1rem;
+    }
+}
+
+@media (min-width: 1800px) {
+    #curve_chart {
+        width: 900px;
+        height: 500px;
+    }
+
+    section.right h5 {
+        text-align: center;
+        ;
+        font-weight: bolder;
+        margin-bottom: 10px;
+        font-size: 1.25rem;
+    }
+
+    section.left img.industralization {
+        width: 40%;
+        padding-top: 1rem;
+    }
+}

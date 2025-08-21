@@ -1,0 +1,168 @@
+:root {
+    --main-color: #95bdbd;
+    --accent-color: #6fbb9a;
+    --text-highlight: #76bd9b;
+}
+
+body {
+    background-color: #afbabd;
+    background-image: url(/images/bg.png);
+    background-repeat: repeat-x;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+a {
+    color: red;
+}
+
+header,
+nav,
+footer {
+    text-align: center;
+}
+
+@font-face {
+    font-family: PixelifySans;
+    src: url(https://cdn.jsdelivr.net/gh/Pixelify/pixelify-fonts@1.0.0/fonts/PixelifySans-Regular.ttf) format('truetype');
+}
+
+h1 {
+    color: white;
+    border: 5px solid var(--main-color);
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 50%;
+    font-size: 2em;
+    font-family: PixelifySans;
+    text-shadow: 0 0 5px black;
+    box-shadow: 0 0 10px black;
+    background: linear-gradient(to bottom, var(--main-color), #f0f0f0);
+    max-width: 90%;
+    width: 300px;
+}
+
+.menu ul {
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.menu li {
+    list-style: none;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    background-color: var(--accent-color);
+    padding: 10px;
+    display: block;
+    border-radius: 10px;
+}
+
+.contain {
+    background-color: #fff;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: var(--text-highlight);
+    border: 1px dotted var(--text-highlight);
+    border-left: 10px solid #d0e35b;
+    padding: 10px;
+    border-radius: 10px 0 0 10px;
+}
+
+h3 {
+    color: #ff705b;
+    background-color: #fbf9cc;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.imgL,
+.imgR {
+    max-width: 50%;
+    height: auto;
+    float: none;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+.clear {
+    clear: both;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.more {
+    text-align: right;
+}
+
+.more::after {
+    content: url(/web03/images/ico_arrow.png);
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+a[href^="mailto://"]::after {
+    content: url(/web03/images/ico_mail.png);
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+a[href*="com"]::after {
+    content: url(/web03/images/ico_blank.png);
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+main>section+section {
+    margin-top: 80px;
+}
+
+.imgRad {
+    border-radius: 50%;
+    border: 1px solid blueviolet;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+dl {
+    display: block;
+    clear: both;
+}
+
+footer {
+    padding: 20px;
+    background-color: #eee;
+    font-size: 0.9em;
+}
+
+@media screen and (min-width: 768px) {
+    .imgL {
+        float: left;
+        margin-right: 20px;
+    }
+
+    .imgR {
+        float: right;
+        margin-left: 20px;
+    }
+
+    .contain {
+        padding: 40px 80px;
+    }
+}

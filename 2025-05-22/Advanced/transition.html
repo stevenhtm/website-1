@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transition【轉換】</title>
+    <style>
+        section {
+            border: 2px solid black;
+            padding: 10px;
+            margin: 10px;
+            height: 500px;
+        }
+
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: lightgreen;
+            border: 1px solid black;
+
+            /* transition-duration: 1s;
+            transition-property: width height background-color;
+            transition-timing-function: ease;
+            transition-delay: 1s; */
+
+            /* transition: 1s width ease 1s; */
+
+            transition: 1s width ease 1s,
+                1s height ease 2s,
+                1s background-color ease 3s;
+        }
+
+        div:hover {
+            width: 400px;
+            height: 400px;
+            background-color: lightseagreen;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>transition【轉換】</h1>
+    <section>
+        <div>box</div>
+    </section>
+</body>
+
+</html>

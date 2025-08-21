@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>相關背景知識</title>
+        <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+        <style>
+            :root {
+                --danger: red;
+                --primary: blue;
+                --yellow: yellow;
+            }
+
+            .local {
+                --danger: pink;
+            }
+
+            .box {
+                width: 300px;
+                height: 300px;
+                background-color: green;
+                border: 10px solid yellow;
+                padding: 50px;
+                /* box-sizing: border-box; */
+            }
+
+            .bg-color {
+                background-color: var(--danger);
+            }
+        </style>
+</head>
+
+<body>
+    <div class="box bg-color"></div>
+    <div class="local">
+        <div class="box bg-color"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
